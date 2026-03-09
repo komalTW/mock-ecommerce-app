@@ -36,3 +36,4 @@ The frontend proxies `/api` to the backend when both are running, so use the fro
 - **Products**: List with category filter and search, product detail page
 - **Cart**: Add/remove/update quantity, in-memory on the backend (resets on server restart)
 - **UI**: Dark theme, responsive layout
+# mock-ecommerce-app
