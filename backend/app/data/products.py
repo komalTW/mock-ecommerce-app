@@ -1,0 +1,63 @@
+PRODUCTS = [
+    {
+        "id": "1",
+        "name": "Wireless Bluetooth Headphones",
+        "description": "Premium noise-cancelling over-ear headphones with 30hr battery.",
+        "price": 129.99,
+        "category": "electronics",
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+        "stock": 45,
+    },
+    {
+        "id": "2",
+        "name": "Organic Cotton T-Shirt",
+        "description": "Soft, sustainable cotton tee. Available in multiple colors.",
+        "price": 29.99,
+        "category": "clothing",
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+        "stock": 120,
+    },
+    {
+        "id": "3",
+        "name": "Stainless Steel Water Bottle",
+        "description": "32oz insulated bottle, keeps drinks cold 24hrs or hot 12hrs.",
+        "price": 34.99,
+        "category": "accessories",
+        "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400",
+        "stock": 80,
+    },
+    {
+        "id": "4",
+        "name": "Mechanical Keyboard",
+        "description": "RGB backlit mechanical keyboard with Cherry MX switches.",
+        "price": 149.99,
+        "category": "electronics",
+        "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400",
+        "stock": 25,
+    },
+    {
+        "id": "5",
+        "name": "Running Sneakers",
+        "description": "Lightweight running shoes with responsive cushioning.",
+        "price": 89.99,
+        "category": "clothing",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+        "stock": 60,
+    },
+    {
+        "id": "6",
+        "name": "Leather Wallet",
+        "description": "Slim genuine leather bifold wallet with card slots.",
+        "price": 49.99,
+        "category": "accessories",
+        "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
+        "stock": 100,
+    },
+]
+
+CATEGORIES = [
+    {"id": "all", "name": "All"},
+    {"id": "electronics", "name": "Electronics"},
+    {"id": "clothing", "name": "Clothing"},
+    {"id": "accessories", "name": "Accessories"},
+]

@@ -1,0 +1,179 @@
+.order-detail-page .back {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  padding: 0;
+  cursor: pointer;
+}
+
+.order-detail-page .back:hover {
+  color: var(--accent);
+}
+
+.order-meta {
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+}
+
+.order-section {
+  margin-bottom: 2rem;
+}
+
+.order-section h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.order-items-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.order-detail-item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.order-detail-item-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.order-detail-item-name {
+  margin: 0 0 0.25rem;
+  font-weight: 500;
+}
+
+.order-detail-item-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.order-detail-item-subtotal {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  margin: 0;
+}
+
+.order-subtotal {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.shipping-address {
+  font-style: normal;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.logistics-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.logistics-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.logistics-row:last-child {
+  border-bottom: none;
+}
+
+.logistics-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.logistics-tracking {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+
+.logistics-status.status-pending { color: var(--muted); }
+.logistics-status.status-in_transit { color: #a78bfa; }
+.logistics-status.status-out_for_delivery { color: var(--accent); }
+.logistics-status.status-delivered { color: var(--accent); }
+
+.returns-info {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.returns-info ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.return-request {
+  max-width: 400px;
+}
+
+.return-intro {
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.return-reason-input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  resize: vertical;
+}
+
+.return-reason-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.request-return-btn {
+  padding: 0.6rem 1.25rem;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.request-return-btn:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.request-return-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.order-detail-page .form-error {
+  color: var(--danger);
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+}
